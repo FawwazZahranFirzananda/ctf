@@ -1,0 +1,8 @@
+/* ===== Fix Logo Visibility ===== */
+[data-layout="horizontal"] .horizontal-logo .logo-dark {
+    display: block !important; /* Paksa tampilkan logo-dark */
+}
+
+[data-layout="horizontal"][data-topbar="light"] .horizontal-logo .logo-light {
+    display: none !important; /* Sembunyikan logo-light jika topbar light */
+}
